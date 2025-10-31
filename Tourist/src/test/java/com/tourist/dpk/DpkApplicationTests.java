@@ -1,4 +1,4 @@
-package com.guider.dpk;
+package com.tourist.dpk;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

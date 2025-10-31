@@ -1,4 +1,4 @@
-package com.guider.dpk;
+package com.tourist.dpk;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
